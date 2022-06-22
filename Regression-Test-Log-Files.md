@@ -1,0 +1,12 @@
+### Compile Log files
+* [Root]\x_win95\x_lansa\[partition]\Compile\[Build Id]\CompiledObjects.txt (All successfully compiled objects)
+* [Root]\x_win95\x_lansa\[partition]\Compile\[Build Id]\FailedObjects.txt (All objects which failed to compile)
+* [Root]\x_win95\x_lansa\[partition]\Compile\[Build Id]\Result.txt (Summary of compile)
+* [Root]\lansa\lansa\lansa\lansa\xxx_build.txt (Detailed build results)
+* [Root]\lansa\lansa\lansa\lansa\xxx_compile.txt (Detailed compile results)
+
+### Test Log Files
+* [Root]\tmp\x_err.log
+* [Root]\Verifier_Test_Report.txt (Detailed report of all the tests)
+* [Root]\Verifier_Test_Summary.txt
+* [Primary Root]\Verifier_Total_Summary.txt (Concatenation of all [Root]\Verifier_Test_Summary.txt files)
