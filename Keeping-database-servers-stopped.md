@@ -1,0 +1,2 @@
+### On AWS
+Add the tag RDS_KEEP_STOPPED=YES
