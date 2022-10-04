@@ -13,3 +13,22 @@ Testing
 ## LANSA Version Upgrade Process
 
 Testing
+x
+x
+x
+ 
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
