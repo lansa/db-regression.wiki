@@ -1,3 +1,5 @@
+# Contents
+ [Architecture](home)
 # Log Files
  [Interpreting the Database Regression Test ErrorReport](Interpreting-the-Database-Regression-Test-Error-Report)
 
