@@ -13,7 +13,7 @@ The main concept to understand is that resources are left in place. They are mer
 
 All resources are tagged with LansaVersion = [LANSA Version number]. E.g. LansaVersion = 150050
 
-AWS external databases are tagged with RDS_KEEP_STOPPED=YES. This will ensure that the databases are kept stopped, as they will are started for the maintenance window and must be stopped after the window closes.
+AWS external databases are tagged with RDS_KEEP_STOPPED=YES. This will ensure that the databases are kept stopped, as they will be started for the maintenance window and must be stopped after the window closes.
 
 ### Database backups
 
