@@ -1,8 +1,8 @@
 ## Contents
-1. <a href="#architecture">Architectural Overview</a>
+1. <a href="#architectural-overview">Architectural Overview</a>
 1. <a href="#upgrade">LANSA Version Upgrade Process</a>
 
-<a name="architecture" />
+<a name="architectural-overview" />
 
 ## Architectural Overview
 
