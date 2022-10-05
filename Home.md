@@ -54,7 +54,7 @@ And any typed in value
 
 When a Database Type is chosen, the tests are run in its own LANSA system as a Primary test and also in the MSSQLS configuration as a Secondary test, except for DB2ISERIES which is only run as a Secondary test..
 
-The MSSQL configuration has the file C:\Program Files (x86)\LANSA\Verifier_Connection.dat.
+The MSSQL configuration has the file C:\Program Files (x86)\LANSA\Verifier_Connection.dat. Its default configuration SHOULD be this - that is, all connections are commented out with a ';'.
 
 ```
 ; Common connection file can be set up under registry: "HKLM/Software/LANSA/LX_VT_CVL" to the connecton file name, eg: "../xyz.dat".
@@ -67,6 +67,16 @@ The MSSQL configuration has the file C:\Program Files (x86)\LANSA\Verifier_Conne
 ;TestSecondaryMySQ   PCXUSER2            Pcxuser@122robg
 ;TestSecondaryORA    PCXUSER2            Pcxuser@122robg
 ```
+
+An environment is enabled by removing the leading ';'.
+
+The mapping from Database Type to Connection LU Name is as follows:
+
+* DB2ISERIES - LANSA01_DEVPGMLIB
+* MSSQLS - TestPrimaryMSSQLS   
+* SQLANYWHERE - TestSecondarySQLA   
+* MYSQL - TestSecondaryMySQ   
+* ODBCORACLE - TestSecondaryORA    
 
 <a name="upgrade" />
 
