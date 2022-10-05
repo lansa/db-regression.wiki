@@ -1,6 +1,7 @@
 ## Contents
 1. <a href="#architecture">Architectural Overview</a>
    1. <a href="#another-level">Another Level</a>
+1. <a href="#pipeline">Pipeline</a>
 1. <a href="#upgrade">LANSA Version Upgrade Process</a>
 
 <a name="architecture" />
@@ -28,6 +29,19 @@ Databases are backed up to S3 bucket `s3://lansa-us-east-1/db-regression-test/ba
 ### Another Level
 
 Text on another level
+
+<a name="pipeline" />
+
+## Pipeline
+
+DatabaseType - Use same names as LANSA uses for its runtime parameter. As follows with the LANSA installs 
+
+- SQLAZURE
+- MSSQLS
+- ODBCORACLE
+- SQLANYWHERE
+- MYSQL
+- DB2ISERIES
 
 <a name="upgrade" />
 
