@@ -57,7 +57,7 @@ And any typed in value
 
 **Compile Flag** - Either True or False
 
-**Execute Flag** - Either True or False
+**Test Flag** - Either True or False
 
 ### How to Compile & Execute Tests
 
@@ -95,7 +95,14 @@ The mapping from Database Type to Connection LU Name is as follows:
 
 #### Using the db-test.ps1 script to compile and execute the tests
 
-To compile and execute the tests
+To compile and execute the tests, execute the PowerShell script <LANSA Root>\lansa\VersionControl\Scripts\db-test.ps1.
+
+The only parameters required to be passed in are:
+
+| Parameter | Values
+|:--------- |:------
+| Compile | True or False
+| Test | True or False
 
 <a name="upgrade" />
 
