@@ -1,6 +1,5 @@
 ## Contents
 1. <a href="#architecture">Architectural Overview</a>
-   1. <a href="#another-level">Another Level</a>
 1. <a href="#pipeline">Pipeline</a>
 1. <a href="#upgrade">LANSA Version Upgrade Process</a>
 
@@ -46,12 +45,6 @@ use dbregressiontest
 CREATE USER pcxuser2 FROM LOGIN pcxuser2;
 EXEC sp_addrolemember 'db_owner', 'pcxuser2';
 ```
-
-<a name="another-level" />
-
-### Another Level
-
-Text on another level
 
 <a name="pipeline" />
 
