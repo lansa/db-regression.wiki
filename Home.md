@@ -47,6 +47,7 @@ Limited to these values, and its a multi-select list:
 **LansaVersion**
 
 150050 (default)
+
 Will increase the codified list as and when they are available.
 And any typed in value
 
