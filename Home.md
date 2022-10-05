@@ -20,7 +20,9 @@ All resources are tagged with LansaVersion = [LANSA Version number]. E.g. LansaV
 
 AWS external databases are tagged with RDS_KEEP_STOPPED=YES. This will ensure that the databases are kept stopped, as they will be started for the maintenance window and must be stopped after the window closes.
 
-### Database Naming
+### Databases
+
+#### Naming
 
 SQLAZURE - dbregressiontest/[lansa version]
 
@@ -28,9 +30,22 @@ ODBCORACLE - ora[lansa version]
 
 MySQL - mysql[lansa version]
 
-### Database backups
+#### Database backups
 
 Databases are backed up to S3 bucket `s3://lansa-us-east-1/db-regression-test/backups/[lansa Version]/[database type]`. e.g. `s3://lansa-us-east-1/db-regression-test/backups/150050/oracle`
+
+#### New database
+
+None of this should be required as it should be restored from the database backups.
+
+**SQLAZURE**
+
+```
+create login [PCXUSER2] with password='Pcxuser@122robg'
+use dbregressiontest
+CREATE USER pcxuser2 FROM LOGIN pcxuser2;
+EXEC sp_addrolemember 'db_owner', 'pcxuser2';
+```
 
 <a name="another-level" />
 
