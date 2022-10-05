@@ -34,14 +34,39 @@ Text on another level
 
 ## Pipeline
 
-DatabaseType - Use same names as LANSA uses for its runtime parameter. As follows with the LANSA installs 
+**DatabaseType** - Use same names as LANSA uses for its runtime parameter. As follows with the LANSA install directories alongside
 
-- SQLAZURE
-- MSSQLS
-- ODBCORACLE
-- SQLANYWHERE
-- MYSQL
-- DB2ISERIES
+Limited to these values, and its a multi-select list:
+- SQLAZURE : C:\Program Files (x86)\AZURESQL
+- MSSQLS : C:\Program Files (x86)\LANSA
+- ODBCORACLE : C:\Program Files (x86)\AZURESQL\ORACLE
+- SQLANYWHERE : C:\Program Files (x86)\SQLANYWHERE
+- MYSQL : C:\Program Files (x86)\MySQL
+- DB2ISERIES : n/a
+
+**LansaVersion**
+
+150050 (default)
+Will increase the codified list as and when they are available.
+And any typed in value
+
+### Test Execution
+
+When a Database Type is chosen, the tests are run in its own LANSA system as a Primary test and also in the MSSQLS configuration as a Secondary test, except for DB2ISERIES which is only run as a Secondary test..
+
+The MSSQL configuration has the file C:\Program Files (x86)\LANSA\Verifier_Connection.dat.
+
+```
+; Common connection file can be set up under registry: "HKLM/Software/LANSA/LX_VT_CVL" to the connecton file name, eg: "../xyz.dat".
+;
+; <LU Name - 20>    <User Id - 20>      <Password - 20>     <Client-to-Server Table - Char(10)> <Server-to-Client Table - Char(10)>
+;------------------|-------------------|-------------------|---------|---------|
+;LANSA01_DEVPGMLIB   DEVUSER             DUMMY
+;TestPrimaryMSSQLS   PCXUSER2            Pcxuser@122robg
+;TestSecondarySQLA   PCXUSER2            Pcxuser@122robg
+;TestSecondaryMySQ   PCXUSER2            Pcxuser@122robg
+;TestSecondaryORA    PCXUSER2            Pcxuser@122robg
+```
 
 <a name="upgrade" />
 
