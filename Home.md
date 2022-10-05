@@ -50,7 +50,9 @@ Limited to these values, and its a multi-select list:
 Will increase the codified list as and when they are available.
 And any typed in value
 
-### Test Execution
+### How to Execute Tests
+
+The VM to use is located by matching the LansaVersion tag.
 
 When a Database Type is chosen, the tests are run in its own LANSA system as a Primary test and also in the MSSQLS configuration as a Secondary test, except for DB2ISERIES which is only run as a Secondary test..
 
