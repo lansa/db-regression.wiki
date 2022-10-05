@@ -59,6 +59,8 @@ And any typed in value
 
 **Test Flag** - Either True or False
 
+**Stop Resources Flag** - Either True or False
+
 ### How to Compile & Execute Tests
 
 The VM to use is located by matching the LansaVersion tag.
