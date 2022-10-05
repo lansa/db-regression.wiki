@@ -34,6 +34,8 @@ Text on another level
 
 ## Pipeline
 
+### Pipeline Parameters
+
 **DatabaseType** - Use same names as LANSA uses for its runtime parameter. As follows with the LANSA system root paths alongside
 
 Limited to these values, and its a multi-select list:
@@ -53,7 +55,11 @@ Limited to these values, and its a multi-select list:
 Will increase the codified list as and when they are available.
 And any typed in value
 
-### How to Execute Tests
+**Compile Flag** - Either True or False
+
+**Execute Flag** - Either True or False
+
+### How to Compile & Execute Tests
 
 The VM to use is located by matching the LansaVersion tag.
 
@@ -86,6 +92,10 @@ The mapping from Database Type to Connection LU Name is as follows:
 | SQLANYWHERE | TestSecondarySQLA   
 | MYSQL | TestSecondaryMySQ   
 | ODBCORACLE | TestSecondaryORA    
+
+#### Using the db-test.ps1 script to compile and execute the tests
+
+To compile and execute the tests
 
 <a name="upgrade" />
 
