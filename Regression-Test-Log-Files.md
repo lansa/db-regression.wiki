@@ -6,6 +6,7 @@
 * [Root]\lansa\lansa\[database]\xxx_compile.txt (Detailed compile results)
 
 Where [database] is the same as the last segment of the [Root] path. E.g. when [Root] = C:\Program Files (x86)\SQLANYWHERE then [database] = SQLANYWHERE.
+Note that the [Root]\lansa\lansa\[database] directory needs to have all the files in it deleted before the compile starts.
 
 ### Test Log Files
 * [Root]\tmp\x_err.log
