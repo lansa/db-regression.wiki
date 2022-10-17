@@ -1,7 +1,7 @@
 ### Compile Log files
-* [Root]\x_win95\x_lansa\\[partition]\Compile\DBTEST\CompiledObjects.txt (All successfully compiled objects)
-* [Root]\x_win95\x_lansa\\[partition]\Compile\DBTEST\FailedObjects.txt (All objects which failed to compile)
-* [Root]\x_win95\x_lansa\\[partition]\Compile\DBTEST\Result.txt (Summary of compile)
+* [Root]\x_win95\x_lansa\X_WBP\Compile\DBTEST\CompiledObjects.txt (All successfully compiled objects)
+* [Root]\x_win95\x_lansa\X_WBP\Compile\DBTEST\FailedObjects.txt (All objects which failed to compile)
+* [Root]\x_win95\x_lansa\X_WBP\Compile\DBTEST\Result.txt (Summary of compile)
 * [Root]\lansa\lansa\[database]\xxx_build.txt (Detailed build results)
 * [Root]\lansa\lansa\[database]\xxx_compile.txt (Detailed compile results)
 
