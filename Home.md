@@ -64,6 +64,8 @@ Limited to these values, and its a multi-select list:
 | MYSQL | C:\Program Files (x86)\MySQL
 | DB2ISERIES | n/a
 
+Note that the ODBC 32 bit DSNs are the same name as the last element of the `System Root Path` above. E.g. `SQLAZURE` Database Type uses DSN `AZURESQL`
+
 **LansaVersion**
 
 150050 (default)
