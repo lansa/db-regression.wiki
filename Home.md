@@ -130,6 +130,8 @@ The only parameters required to be passed in are:
 
 This is the main process through which the resources are created using the templates.
 
+[Passwords](passwords) are in AWS Secrets Manager. [Default stack parameters]() are stored in AWS Systems Manager Parameter Store.
+
 Lets use the example of upgrading from EPC150050 to EPC150060.
 
 1. Create stack 150060 using 150050 backups. This is a script that is run from a developer's Windows machine. Its not part of the pipeline. Once all the resources are up and running, the LANSA systems on the VM that use the external databases are updated, using a script, with the connection details of those external database. This entails updating the ODBC DSN. The script is run use AWS Systems Manager. So this whole step is controlled as a whole and implemented as one process. This is also the same script which is executed by the DevOps pipeline to ensure that all the resources exist and are running. Yes, databases may be started that are not used, and that keeps the script simple. This is the command `.\aws_provision_stack.ps1 150060 150050`. Note that the current region must be us-east-1 => `Set-DefaultAWSRegion 'us-east-1'`
