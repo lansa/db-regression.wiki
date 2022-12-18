@@ -130,7 +130,7 @@ The only parameters required to be passed in are:
 
 This is the main process through which the resources are created using the templates.
 
-[Passwords](passwords) are in AWS Secrets Manager. [Default stack parameters]() are stored in AWS Systems Manager Parameter Store.
+[Passwords](passwords) are in AWS Secrets Manager. [Default stack parameters](Stack-Standard-Configuration-Parameters) are stored in AWS Systems Manager Parameter Store.
 
 Lets use the example of upgrading from EPC150050 to EPC150060.
 
