@@ -136,6 +136,8 @@ Lets use the example of upgrading from EPC150050 to EPC150060.
 
 1. Create stack 150060 using 150050 backups. This is a script that is run from a developer's Windows machine. Its not part of the pipeline. Once all the resources are up and running, the LANSA systems on the VM that use the external databases are updated, using a script, with the connection details of those external database. This entails updating the ODBC DSN. The script is run use AWS Systems Manager. So this whole step is controlled as a whole and implemented as one process. This is also the same script which is executed by the DevOps pipeline to ensure that all the resources exist and are running. Yes, databases may be started that are not used, and that keeps the script simple. This is the command `.\aws_provision_stack.ps1 150060 150050`. The script sets the default region to `us-east-1`.
 2. Architect/Administrator installs EPC150060 on every LANSA system on the VM.
-3. Script is run by Architect to backup all the databases to the 150060 S3 bucket.
+3. Script is run by Architect to backup all the databases to the 150060 S3 bucket. Note that if a backup has already been done then the existing backup must be removed. For AWS that requires deleting the snapshot that has the same name as the database:
+![image](https://user-images.githubusercontent.com/4089160/208349426-629bad54-f1a3-48e1-88cf-62a87608cffa.png)
+
 4. The architect bakes the new VM Image for 150060 and tags it LansaVersion=150060.
 5. New VM is started by architect from the 150060 image and the VM is tagged LansaVersion=150060
