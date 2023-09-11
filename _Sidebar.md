@@ -6,6 +6,8 @@
  [Passwords](passwords)
 
  [Stack Standard Configuration Parameters](Stack-Standard-Configuration-Parameters)
+
+ [IBM i Native IO usage](IBM-i-Native-IO-usage)
 # Log Files
  [Interpreting the Database Regression Test ErrorReport](Interpreting-the-Database-Regression-Test-Error-Report)
 
