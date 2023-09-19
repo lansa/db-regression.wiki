@@ -25,4 +25,4 @@ But whether or not Native IO is used is separate to that. If Native IO is the de
          pX_DBM->fUseNativeIO = FALSE;
       }
 ```
-The logic above may be interpreted as use SQL for all Physical File IO. For Logical Views all `DELETE`, `INSERT` and `UPDATE` requests use SQL. And further, for LVs, SQL will be used if `FETCH` with RRNO, or its a `FETCH` or `SELECT` which is requesting a `LOCK`. Thus most `SELECT` statements will use Native IO by default.
+The logic above may be interpreted as use SQL for all Physical File IO. For Logical Views all `DELETE`, `INSERT` and `UPDATE` requests use SQL. And further, for LVs, SQL will be used if `FETCH` with RRNO, or its a `FETCH` or `SELECT` which is requesting a `LOCK`. Thus most `SELECT` statements that use Logical Views will use Native IO by default.
